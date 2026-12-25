@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "summary": {
+    "records": 6,
+    "attainable_thresholds": 4,
+    "max_feasible_coverage": 0.3333333333333333,
+    "selected_risk": 0
+  },
+  "details": {
+    "max_risk": 0.2,
+    "curve": [
+      {
+        "threshold": 0.98,
+        "accepted": 1,
+        "errors": 0,
+        "coverage": 0.16666666666666666,
+        "risk": 0,
+        "generalized_risk": 0
+      },
+      {
+        "threshold": 0.95,
+        "accepted": 2,
+        "errors": 0,
+        "coverage": 0.3333333333333333,
+        "risk": 0,
+        "generalized_risk": 0
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 4,
+        "errors": 1,
+        "coverage": 0.6666666666666666,
+        "risk": 0.25,
+        "generalized_risk": 0.16666666666666666
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 6,
+        "errors": 2,
+        "coverage": 1,
+        "risk": 0.3333333333333333,
+        "generalized_risk": 0.3333333333333333
+      }
+    ],
+    "selected": {
+      "threshold": 0.95,
+      "accepted": 2,
+      "errors": 0,
+      "coverage": 0.3333333333333333,
+      "risk": 0,
+      "generalized_risk": 0
+    }
+  },
+  "artifact": null
+}
