@@ -1,22 +1,26 @@
 <div align="center">
 
-<img src="assets/banner.zh-CN.svg" alt="TiedRiskCoverage · 按完整并列组选择置信度阈值。" width="730">
-
-**按完整并列组选择置信度阈值。**
-
-<img src="assets/badges.zh-CN.svg" alt="Node.js 22+ · 0BSD">
+<img src="assets/banner.zh-CN.svg" width="100%" alt="TiedRiskCoverage · 相同的分数，一起取舍。">
 
 [English](README.md) · **简体中文** · [下载 ZIP](https://github.com/llwwx/TiedRiskCoverage/archive/refs/heads/main.zip) · [CI](https://github.com/llwwx/TiedRiskCoverage/actions/workflows/ci.yml) · [反馈问题](https://github.com/llwwx/TiedRiskCoverage/issues)
+
+**在不拆分同分样本的前提下选择风险阈值，查看多接收一批样本需要承担的风险。**
+
+</div>
+
+> **1 分钟上手** · [下载并解压](https://github.com/llwwx/TiedRiskCoverage/archive/refs/heads/main.zip)，双击 [index.html](index.html)，选择 **Example A · Two tied scores**。全程离线。
+>
+> 为人工复核设置置信度阈值。示例 A 在风险上限 20% 时接受 **6 条中的 2 条**。滑到 25% 后，两条得分为 0.8 的记录一起进入，覆盖数变为 4 条。
+
+风险取自输入的带标签样本，不保证新群体上的表现。 [查看输入](examples/fixture.json) · [核对结果](examples/risk-budget.json)
+
+<a href="assets/demo.png"><img src="assets/demo.png" alt="阈值为 0.95 时，6 条记录中有 2 条满足风险预算。" width="100%"></a>
+
+<div align="center">
 
 [使用场景](#使用场景) · [快速开始](#快速开始) · [计算方法](#计算方法) · [输入与输出](#输入与输出) · [适用边界](#适用边界) · [开发验证](#开发验证) · [许可](#许可)
 
 </div>
-
-**1 分钟上手** · [下载并解压](https://github.com/llwwx/TiedRiskCoverage/archive/refs/heads/main.zip)，双击 [index.html](index.html)，选择 **Example A**。全程在浏览器本地运行。
-
-为人工复核设置置信度阈值。示例 A 在风险上限 20% 时接受 **6 条中的 2 条**。滑到 25% 后，两条得分为 0.8 的记录一起进入，覆盖数变为 4 条。
-
-风险取自输入的带标签样本，不保证新群体上的表现。 [查看输入](examples/fixture.json) · [核对结果](examples/risk-budget.json)
 
 ## 使用场景
 
@@ -32,7 +36,9 @@
 
 1. [下载并解压 ZIP](https://github.com/llwwx/TiedRiskCoverage/archive/refs/heads/main.zip)，在解压目录内双击 [index.html](index.html)。页面可独立离线运行，无需安装 Node.js、注册账号或启动服务器。
 2. **Maximum selective risk** 设为 `0.2` 时，**Example A** 选择阈值 `0.95`。上限升至 `0.25` 后可接收四条记录。**Example B** 在上限 `0.2` 时没有可行阈值。
-3. 用 **Open local JSON** 载入本地 JSON，也可直接修改输入框。点击 **Analyze**，再用 **Download report** 保存 `report.json`。
+3. 用 **Open JSON** 载入本地 JSON，也可直接修改输入框。点击 **Analyze**，再用 **Download report** 保存 `report.json`。
+
+**读图提示** · 每个点都是实际可选的阈值。移到下一个点时，两条 0.80 分的记录会同时进入，无法只取其中一条。
 
 [示例 A](examples/fixture.json) · [示例 B](examples/variant.json) · [浏览器截图](assets/demo.png)
 
@@ -126,6 +132,8 @@ if (r.details.selected?.threshold !== 0.95 || r.details.selected.accepted !== 2)
 延伸阅读 · [NeurIPS 2024](https://papers.neurips.cc/paper_files/paper/2024/hash/047c84ec50bd8ea29349b996fc64af4b-Abstract-Conference.html).
 
 ## 开发验证
+
+<img src="assets/badges.zh-CN.svg" alt="Node.js 22+ · 0BSD">
 
 [CI](.github/workflows/ci.yml) 覆盖 Linux、Windows、macOS 及 Node.js 22、24，无需安装第三方包。
 

@@ -1,40 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img" aria-labelledby="title" lang="zh-CN">
 <title id="title">单个阈值无法拆开同分样本 阈值降到 0.80 时两条记录同时纳入，风险升至 1/4，超过 0.20 上限。</title>
-<defs><linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0a1423"/><stop offset="1" stop-color="#14263a"/></linearGradient></defs>
-<rect x="0" y="0" width="960" height="344" rx="18" fill="url(#bg)" stroke="none" opacity="1"/>
-<text x="34" y="45" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26.00" font-weight="650" letter-spacing="0" fill="#f6f9ff">单个阈值无法拆开同分样本</text>
-<path d="M35 62L925 62" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<path d="M35 285L925 285" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<rect x="35" y="307" width="4" height="16" rx="2" fill="#85dbec" stroke="none" opacity="1"/>
-<text x="52" y="321" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" font-weight="400" letter-spacing="0" fill="#c2d2e4">阈值降到 0.80 时两条记录同时纳入，风险升至 1/4，超过 0.20 上限。</text>
-<text x="41" y="111" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9db3ce">1/3</text>
-<path d="M88 106L583 106" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<text x="41" y="144" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9db3ce">1/4</text>
-<path d="M88 139L583 139" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<text x="41" y="243" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9db3ce">0</text>
-<path d="M88 238L583 238" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<text x="45" y="87" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="500" letter-spacing="0" fill="#9db3ce">风险</text>
-<path d="M88 159L584 159" stroke="#ffbf81" stroke-width="2" stroke-dasharray="5 5"/>
-<text x="100" y="151" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="600" letter-spacing="0" fill="#ffbf81">上限 0.20</text>
-<path d="M167.5 238L167.5 238" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<circle cx="167.5" cy="238" r="7" fill="#85dbec"/>
-<text x="167.5" y="223" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#c2d2e4">0.98</text>
-<text x="167.5" y="266" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9db3ce">1/6</text>
-<path d="M247 238L247 238" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<circle cx="247" cy="238" r="7" fill="#85dbec"/>
-<text x="247" y="223" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#c2d2e4">0.95</text>
-<text x="247" y="266" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9db3ce">2/6</text>
-<path d="M406 139L406 238" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<circle cx="406" cy="139" r="7" fill="#ff9a9d"/>
-<text x="406" y="124" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#c2d2e4">0.8</text>
-<text x="406" y="266" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9db3ce">4/6</text>
-<path d="M565 106L565 238" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<circle cx="565" cy="106" r="7" fill="#ff9a9d"/>
-<text x="565" y="91" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#c2d2e4">0.5</text>
-<text x="565" y="266" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9db3ce">6/6</text>
-<rect x="633" y="88" width="280" height="173" rx="10" fill="#192f48" stroke="#2a425e" opacity="1"/>
-<text x="657" y="124" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" font-weight="400" letter-spacing="0" fill="#c2d2e4">选中阈值</text>
-<text x="657" y="177" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="38.00" font-weight="700" letter-spacing="0" fill="#85dbec">0.95</text>
-<text x="657" y="211" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" font-weight="500" letter-spacing="0" fill="#f6f9ff">覆盖率  2 / 6</text>
-<text x="657" y="239" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" font-weight="500" letter-spacing="0" fill="#f6f9ff">错误数  0</text>
+<defs><linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0A1B2D"/><stop offset="1" stop-color="#162E42"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="344" rx="11" fill="url(#bg)" stroke="none" opacity="1"/>
+<text xml:space="preserve" style="white-space:pre" x="34" y="45" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26.00" font-weight="650" letter-spacing="0" fill="#F1F7FF">单个阈值无法拆开同分样本</text>
+<path d="M35 62L925 62" stroke="#415768" stroke-width="1" stroke-dasharray="none"/>
+<path d="M35 285L925 285" stroke="#415768" stroke-width="1" stroke-dasharray="none"/>
+<rect x="35" y="307" width="4" height="16" rx="2" fill="#83DBFF" stroke="none" opacity="1"/>
+<text xml:space="preserve" style="white-space:pre" x="52" y="321" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" font-weight="400" letter-spacing="0" fill="#B7D7E5">阈值降到 0.80 时两条记录同时纳入，风险升至 1/4，超过 0.20 上限。</text>
+<text xml:space="preserve" style="white-space:pre" x="41" y="111" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9FBDCB">1/3</text>
+<path d="M88 106L583 106" stroke="#415768" stroke-width="1" stroke-dasharray="none"/>
+<text xml:space="preserve" style="white-space:pre" x="41" y="144" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9FBDCB">1/4</text>
+<path d="M88 139L583 139" stroke="#415768" stroke-width="1" stroke-dasharray="none"/>
+<text xml:space="preserve" style="white-space:pre" x="41" y="243" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9FBDCB">0</text>
+<path d="M88 238L583 238" stroke="#415768" stroke-width="1" stroke-dasharray="none"/>
+<text xml:space="preserve" style="white-space:pre" x="45" y="87" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="500" letter-spacing="0" fill="#9FBDCB">风险</text>
+<path d="M88 159L584 159" stroke="#FFBC7F" stroke-width="2" stroke-dasharray="5 5"/>
+<text xml:space="preserve" style="white-space:pre" x="100" y="151" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="600" letter-spacing="0" fill="#FFBC7F">上限 0.20</text>
+<path d="M167.5 238L167.5 238" stroke="#415768" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="167.5" cy="238" r="7" fill="#83DBFF"/>
+<text xml:space="preserve" style="white-space:pre" x="167.5" y="223" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#B7D7E5">0.98</text>
+<text xml:space="preserve" style="white-space:pre" x="167.5" y="266" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9FBDCB">1/6</text>
+<path d="M247 238L247 238" stroke="#415768" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="247" cy="238" r="7" fill="#83DBFF"/>
+<text xml:space="preserve" style="white-space:pre" x="247" y="223" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#B7D7E5">0.95</text>
+<text xml:space="preserve" style="white-space:pre" x="247" y="266" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9FBDCB">2/6</text>
+<path d="M406 139L406 238" stroke="#415768" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="406" cy="139" r="7" fill="#FFA9AC"/>
+<text xml:space="preserve" style="white-space:pre" x="406" y="124" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#B7D7E5">0.8</text>
+<text xml:space="preserve" style="white-space:pre" x="406" y="266" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9FBDCB">4/6</text>
+<path d="M565 106L565 238" stroke="#415768" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="565" cy="106" r="7" fill="#FFA9AC"/>
+<text xml:space="preserve" style="white-space:pre" x="565" y="91" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#B7D7E5">0.5</text>
+<text xml:space="preserve" style="white-space:pre" x="565" y="266" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="500" letter-spacing="0" fill="#9FBDCB">6/6</text>
+<rect x="633" y="88" width="280" height="173" rx="10" fill="#1C384C" stroke="#415768" opacity="1"/>
+<text xml:space="preserve" style="white-space:pre" x="657" y="124" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" font-weight="400" letter-spacing="0" fill="#B7D7E5">选中阈值</text>
+<text xml:space="preserve" style="white-space:pre" x="657" y="177" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="38.00" font-weight="700" letter-spacing="0" fill="#83DBFF">0.95</text>
+<text xml:space="preserve" style="white-space:pre" x="657" y="211" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" font-weight="500" letter-spacing="0" fill="#F1F7FF">覆盖率  2 / 6</text>
+<text xml:space="preserve" style="white-space:pre" x="657" y="239" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" font-weight="500" letter-spacing="0" fill="#F1F7FF">错误数  0</text>
 </svg>

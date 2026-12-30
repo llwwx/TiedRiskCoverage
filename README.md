@@ -1,22 +1,26 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="TiedRiskCoverage · Choose a threshold without splitting tied scores." width="730">
-
-**Choose a threshold without splitting tied scores.**
-
-<img src="assets/badges.svg" alt="Node.js 22+ · 0BSD">
+<img src="assets/banner.svg" width="100%" alt="TiedRiskCoverage · Equal scores travel together.">
 
 **English** · [简体中文](README.zh-CN.md) · [Download ZIP](https://github.com/llwwx/TiedRiskCoverage/archive/refs/heads/main.zip) · [CI](https://github.com/llwwx/TiedRiskCoverage/actions/workflows/ci.yml) · [Issues](https://github.com/llwwx/TiedRiskCoverage/issues)
+
+**Choose a confidence threshold under a risk limit without splitting tied scores. Inspect the next attainable coverage step.**
+
+</div>
+
+> **One-minute demo** · [Download and extract the ZIP](https://github.com/llwwx/TiedRiskCoverage/archive/refs/heads/main.zip), open [index.html](index.html) and select **Example A · Two tied scores**. Everything runs offline.
+>
+> Choose a confidence threshold for triage. At a 20% risk cap, Example A accepts **2 of 6**. Move the slider to 25% and both records scored 0.8 enter together, raising coverage to 4 of 6.
+
+Risk is empirical on the supplied labeled records. A new population may behave differently. [See the input](examples/fixture.json) · [Check the result](examples/risk-budget.json)
+
+<a href="assets/demo.png"><img src="assets/demo.png" alt="Two of six records fit the risk budget at a threshold of 0.95." width="100%"></a>
+
+<div align="center">
 
 [Why it helps](#why-it-helps) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Input and output](#input-and-output) · [Limits](#limits) · [Development](#development) · [License](#license)
 
 </div>
-
-**One-minute demo** · [Download and extract the ZIP](https://github.com/llwwx/TiedRiskCoverage/archive/refs/heads/main.zip), open [index.html](index.html) and select **Example A**. The page runs locally in your browser.
-
-Choose a confidence threshold for triage. At a 20% risk cap, Example A accepts **2 of 6**. Move the slider to 25% and both records scored 0.8 enter together, raising coverage to 4 of 6.
-
-Risk is empirical on the supplied labeled records. A new population may behave differently. [See the input](examples/fixture.json) · [Check the result](examples/risk-budget.json)
 
 ## Why it helps
 
@@ -32,7 +36,9 @@ A classifier gives two examples exactly the same confidence. Letting the correct
 
 1. [Download and extract the ZIP](https://github.com/llwwx/TiedRiskCoverage/archive/refs/heads/main.zip). Open [index.html](index.html) **from the extracted folder**. The single page runs offline without Node.js, an account or a server.
 2. At **Maximum selective risk** `0.2`, **Example A** selects `0.95`. Raise the cap to `0.25` to accept four records. In **Example B** the cap of `0.2` gives no feasible threshold.
-3. Use **Open local JSON** or edit the JSON directly, then click **Analyze**. **Download report** saves `report.json`.
+3. Use **Open JSON** or edit the JSON directly, then click **Analyze**. **Download report** saves `report.json`.
+
+**Reading the view** · Each dot is an attainable cutoff. The next dot brings in both records at 0.80 together. The gap between dots is a choice you cannot make.
 
 [Example A](examples/fixture.json) · [Example B](examples/variant.json) · [Browser screenshot](assets/demo.png)
 
@@ -126,6 +132,8 @@ The examples are synthetic. Files opened in the browser are limited to 3,000,000
 Related reading · [NeurIPS 2024](https://papers.neurips.cc/paper_files/paper/2024/hash/047c84ec50bd8ea29349b996fc64af4b-Abstract-Conference.html).
 
 ## Development
+
+<img src="assets/badges.svg" alt="Node.js 22+ · 0BSD">
 
 [CI](.github/workflows/ci.yml) covers Node.js 22 and 24 on Linux, Windows and macOS. No packages are required.
 

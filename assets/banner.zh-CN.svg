@@ -1,36 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title" lang="zh-CN">
-<title id="title">TiedRiskCoverage · 按完整并列组选择置信度阈值。</title>
-<defs><linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0a1423"/><stop offset="1" stop-color="#14263a"/></linearGradient></defs>
-<rect x="0" y="0" width="960" height="280" rx="18" fill="url(#bg)" stroke="none" opacity="1"/>
-<path d="M555 0L429 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M587 0L461 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M619 0L493 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M651 0L525 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M683 0L557 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M715 0L589 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M747 0L621 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M779 0L653 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M811 0L685 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M843 0L717 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M875 0L749 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M907 0L781 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M939 0L813 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M971 0L845 280" stroke="#85dbec13" stroke-width="1" stroke-dasharray="none"/>
-<rect x="38" y="40" width="25" height="5" rx="2" fill="#85dbec" stroke="none" opacity="1"/>
-<text x="76" y="48" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="700" letter-spacing="1.35" fill="#85dbec">选择性预测</text>
-<text x="36" y="120" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="50.00" font-weight="700" letter-spacing="-1.4" fill="#f6f9ff">TiedRiskCoverage</text>
-<text x="39" y="166" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22.00" font-weight="400" letter-spacing="0" fill="#c2d2e4">按完整并列组选择置信度阈值。</text>
-<rect x="40" y="205" width="75" height="34" rx="17" fill="#192f48" stroke="#2a425e" opacity="1"/>
-<text x="77.5" y="228" text-anchor="middle" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="600" letter-spacing="0" fill="#f6f9ff">风险</text>
-<rect x="126" y="205" width="75" height="34" rx="17" fill="#192f48" stroke="#2a425e" opacity="1"/>
-<text x="163.5" y="228" text-anchor="middle" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="600" letter-spacing="0" fill="#f6f9ff">覆盖率</text>
-<rect x="212" y="205" width="86" height="34" rx="17" fill="#192f48" stroke="#2a425e" opacity="1"/>
-<text x="255" y="228" text-anchor="middle" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="600" letter-spacing="0" fill="#f6f9ff">并列分数</text>
-<rect x="604" y="33" width="320" height="213" rx="14" fill="#0a1727" stroke="#36536e" opacity="1"/>
-<circle cx="632" cy="62" r="5" fill="#85dbec"/>
-<text x="648" y="67" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="600" letter-spacing="1" fill="#9db3ce">示例  /  A</text>
-<text x="627" y="136" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="49.00" font-weight="700" letter-spacing="0" fill="#85dbec">2 / 6</text>
-<text x="629" y="168" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16.00" font-weight="400" letter-spacing="0" fill="#c2d2e4">风险上限 0.2 时的接收数</text>
-<path d="M629 187L898 187" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<text x="630" y="220" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="400" letter-spacing="0" fill="#9db3ce">fixture.json</text>
+<title id="title">TiedRiskCoverage · 相同的分数，一起取舍。</title>
+<defs></defs>
+<rect x="0" y="0" width="960" height="280" rx="0" fill="#0B2237" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M544 18L544 251" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M577 18L577 251" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M610 18L610 251" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M643 18L643 251" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M676 18L676 251" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M709 18L709 251" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M742 18L742 251" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M775 18L775 251" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M808 18L808 251" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M841 18L841 251" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M874 18L874 251" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M907 18L907 251" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M544 18L931 18" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M544 51L931 51" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M544 84L931 84" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M544 117L931 117" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M544 150L931 150" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M544 183L931 183" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M544 216L931 216" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<path d="M544 249L931 249" fill="none" stroke="#88ACCA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.16"/>
+<rect x="543" y="155" width="388" height="59" rx="0" fill="#57C9BB" stroke="none" stroke-width="1" opacity="0.13"/>
+<path d="M608 214L608 231" fill="none" stroke="#83DBFF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.4"/>
+<circle cx="608" cy="214" r="8" fill="#83DBFF" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M671 214L671 231" fill="none" stroke="#83DBFF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.4"/>
+<circle cx="671" cy="214" r="25" fill="none" stroke="#F5C685" stroke-width="1" opacity="1"/>
+<circle cx="671" cy="214" r="17" fill="none" stroke="#F5C685" stroke-width="1.7" opacity="1"/>
+<circle cx="671" cy="214" r="8" fill="#F5C685" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M795 140L795 231" fill="none" stroke="#83DBFF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.4"/>
+<circle cx="795" cy="140" r="8" fill="#83DBFF" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M920 116L920 231" fill="none" stroke="#83DBFF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.4"/>
+<circle cx="920" cy="116" r="8" fill="#83DBFF" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M544 155L932 155" fill="none" stroke="#74DCCA" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="5 6"/>
+<text x="544" y="145" text-anchor="start" font-family="Cascadia Mono,Consolas,Liberation Mono,Courier New,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,monospace" font-size="16" font-weight="600" letter-spacing="0" fill="#8DEFD7" xml:space="preserve" style="white-space:pre;">20%</text>
+<text x="546" y="52" text-anchor="start" font-family="Cascadia Mono,Consolas,Liberation Mono,Courier New,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,monospace" font-size="14" font-weight="650" letter-spacing="1" fill="#B7D7E5" xml:space="preserve" style="white-space:pre;">风险</text>
+<text x="926" y="258" text-anchor="end" font-family="Cascadia Mono,Consolas,Liberation Mono,Courier New,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,monospace" font-size="14" font-weight="650" letter-spacing="1" fill="#B7D7E5" xml:space="preserve" style="white-space:pre;">覆盖率</text>
+<g transform="translate(39 27) scale(0.92)" color="#83DBFF" fill="none" stroke="#83DBFF" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v23h24M9 21h5v-6h7V9h7"/><circle cx="21" cy="9" r="3" fill="currentColor"/></g>
+<text x="82" y="48" text-anchor="start" font-family="Cascadia Mono,Consolas,Liberation Mono,Courier New,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,monospace" font-size="15" font-weight="650" letter-spacing="2" fill="#83DBFF" xml:space="preserve" style="white-space:pre;">模型评测</text>
+<text x="38" y="128" text-anchor="start" font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="55" font-weight="680" letter-spacing="-1.6" fill="#F1F7FF" xml:space="preserve" style="white-space:pre;">TiedRiskCoverage</text>
+<text x="41" y="171" text-anchor="start" font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="24" font-weight="400" letter-spacing="0" fill="#B7D7E5" xml:space="preserve" style="white-space:pre;">相同的分数，一起取舍。</text>
+<path d="M42 212L78 212" fill="none" stroke="#83DBFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="42" y="248" text-anchor="start" font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#B7D7E5" xml:space="preserve" style="white-space:pre;">选定阈值</text>
+<text x="234" y="248" text-anchor="start" font-family="Cascadia Mono,Consolas,Liberation Mono,Courier New,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,monospace" font-size="17" font-weight="600" letter-spacing="0" fill="#83DBFF" xml:space="preserve" style="white-space:pre;">0.95</text>
 </svg>
