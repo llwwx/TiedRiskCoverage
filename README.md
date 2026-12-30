@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="TiedRiskCoverage · Choose a threshold without splitting tied scores." width="960">
+<img src="assets/banner.svg" alt="TiedRiskCoverage · Choose a threshold without splitting tied scores." width="730">
 
 **Choose a threshold without splitting tied scores.**
 
@@ -11,6 +11,12 @@
 [Why it helps](#why-it-helps) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Input and output](#input-and-output) · [Limits](#limits) · [Development](#development) · [License](#license)
 
 </div>
+
+**One-minute demo** · [Download and extract the ZIP](https://github.com/llwwx/TiedRiskCoverage/archive/refs/heads/main.zip), open [index.html](index.html) and select **Example A**. The page runs locally in your browser.
+
+Choose a confidence threshold for triage. At a 20% risk cap, Example A accepts **2 of 6**. Move the slider to 25% and both records scored 0.8 enter together, raising coverage to 4 of 6.
+
+Risk is empirical on the supplied labeled records. A new population may behave differently. [See the input](examples/fixture.json) · [Check the result](examples/risk-budget.json)
 
 ## Why it helps
 
@@ -31,6 +37,18 @@ A classifier gives two examples exactly the same confidence. Letting the correct
 [Example A](examples/fixture.json) · [Example B](examples/variant.json) · [Browser screenshot](assets/demo.png)
 
 <img src="assets/demo.svg" alt="Node.js · fixture.json · Accepted at risk cap 0.2" width="960">
+
+### What buys more coverage?
+
+On **Example A**, click **Save risk-budget.json** for the [separate diagnostic file](examples/risk-budget.json). **Download report** still exports the original v1 report.
+
+The budget scan checks every larger attainable prefix, since risk can decrease again after an error. It returns the smallest required risk, breaking ties by greater coverage. `extra_risk` is the increase over your cap. A `null` next step means full coverage. Large curves thin the markers while retaining all thresholds in the line and JSON.
+
+From the project root with Node.js 22 or newer, check `next.risk` for Example A using `riskBudget`. Expected output is `0.25`.
+
+```sh
+node -p "require('./core.cjs').riskBudget(require('./examples/fixture.json'), 0.2).next.risk"
+```
 
 ## How it works
 

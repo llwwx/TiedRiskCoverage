@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.zh-CN.svg" alt="TiedRiskCoverage · 按完整并列组选择置信度阈值。" width="960">
+<img src="assets/banner.zh-CN.svg" alt="TiedRiskCoverage · 按完整并列组选择置信度阈值。" width="730">
 
 **按完整并列组选择置信度阈值。**
 
@@ -11,6 +11,12 @@
 [使用场景](#使用场景) · [快速开始](#快速开始) · [计算方法](#计算方法) · [输入与输出](#输入与输出) · [适用边界](#适用边界) · [开发验证](#开发验证) · [许可](#许可)
 
 </div>
+
+**1 分钟上手** · [下载并解压](https://github.com/llwwx/TiedRiskCoverage/archive/refs/heads/main.zip)，双击 [index.html](index.html)，选择 **Example A**。全程在浏览器本地运行。
+
+为人工复核设置置信度阈值。示例 A 在风险上限 20% 时接受 **6 条中的 2 条**。滑到 25% 后，两条得分为 0.8 的记录一起进入，覆盖数变为 4 条。
+
+风险取自输入的带标签样本，不保证新群体上的表现。 [查看输入](examples/fixture.json) · [核对结果](examples/risk-budget.json)
 
 ## 使用场景
 
@@ -31,6 +37,18 @@
 [示例 A](examples/fixture.json) · [示例 B](examples/variant.json) · [浏览器截图](assets/demo.png)
 
 <img src="assets/demo.zh-CN.svg" alt="Node.js · fixture.json · 风险上限 0.2 时的接收数" width="960">
+
+### 再提高覆盖率需要多少风险预算
+
+在 **Example A** 下点击 **Save risk-budget.json**，即可单独下载[示例明细](examples/risk-budget.json)。**Download report** 仍导出原版 v1 报告。
+
+一次错误后，后续样本可能使风险再次下降。工具检查所有覆盖更大的可达前缀，找出所需的最低风险，并列时选覆盖更大者。`extra_risk` 是相对当前上限需增加的量。`next` 为 `null` 表示已经全覆盖。大曲线只抽稀圆点，折线和 JSON 保留全部阈值。
+
+用 Node.js 22 或更高版本在仓库根目录调用 `riskBudget`，核对示例 A 的 `next.risk`，预期输出 `0.25`。
+
+```sh
+node -p "require('./core.cjs').riskBudget(require('./examples/fixture.json'), 0.2).next.risk"
+```
 
 ## 计算方法
 

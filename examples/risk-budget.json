@@ -1,0 +1,15 @@
+{
+  "accepted": 2,
+  "abstained": 4,
+  "threshold": 0.95,
+  "next": {
+    "threshold": 0.8,
+    "accepted": 4,
+    "errors": 1,
+    "coverage": 0.6666666666666666,
+    "risk": 0.25,
+    "generalized_risk": 0.16666666666666666
+  },
+  "additional": 2,
+  "extra_risk": 0.04999999999999999
+}
